@@ -1,0 +1,16 @@
+@use "../utils/index." as *;
+
+label {
+  color: $dark-blue;
+  font-weight: 700;
+}
+input {
+  @include field-border($radius-s);
+}
+textarea {
+  @include field-border($radius-m);
+}
+legend {
+  color: $dark-blue;
+  font-weight: 700;
+}

@@ -1,0 +1,54 @@
+@use "../utils/index." as *;
+
+h1,
+h2,
+h3,
+p,
+ul,
+li {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  background-image: url('../images/billiards.jpg.png');
+  background-repeat: no-repeat;
+  background-position: top;
+  background-size: cover;
+}
+
+h1 {
+  font-size: 32px;
+}
+h2 {
+  font-size: 24px;
+}
+h2 + p {
+  font-size: 18px;
+}
+p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+img {
+  border-width: 2px;
+  border-style: solid;
+  border-color: black;
+}
+:is(h1, h2, h3) {
+  color: $dark-blue;
+}
+::selection {
+  background-color: lightpink;
+  color: black;
+}
+h1,
+h2 {
+  margin-bottom: 20px;
+}
+h3 {
+  margin-bottom: 15px;
+}
+main {
+  padding-top: 250px;
+}

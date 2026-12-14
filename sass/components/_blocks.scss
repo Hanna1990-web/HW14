@@ -1,0 +1,44 @@
+@use "../utils/index." as *;
+
+.block-1 {
+  position: relative;
+  width: 100%;
+  max-width: 650px;
+  min-height: 150px;
+  margin: 0 auto 24px;
+  padding: 24px 24px 70px;
+  border-radius: $radius-l;
+  @include pill($block-bg);
+  text-align: center;
+  font-size: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 3000ms ease-in-out;
+}
+.block-2 {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  padding: 8px 12px;
+  border-radius: $radius-s;
+  @include pill(lightpink);
+  font-size: 14px;
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(80px) scale(0.8);
+    background-color: #ff10f0;
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-20px) scale(1.05);
+    background-color: plum;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    background-color: $block-bg;
+  }
+}

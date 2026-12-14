@@ -1,0 +1,22 @@
+@use "../utils/index." as *;
+
+footer {
+  background-color: $main-background;
+  color: $main-color;
+  @extend %main-border;
+  padding: 30px 0;
+}
+footer address a {
+  display: inline-block;
+  transition: color 1500ms ease;
+}
+footer address a:hover,
+footer address a:focus {
+  color: purple;
+}
+footer address {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 12px;
+}

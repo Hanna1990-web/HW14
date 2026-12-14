@@ -1,0 +1,96 @@
+@use "../utils/index." as *;
+
+section {
+  background-color: $main-background;
+  margin-bottom: 20px;
+  padding: 20px 0;
+  @extend %main-border; 
+}
+section h2 {
+  color: $dark-blue;
+}
+#about p::first-letter {
+  @extend %first-letter-big;
+}
+#cat p::first-letter {
+   @extend %first-letter-big;
+}
+#hobbies li::first-letter {
+   @extend %first-letter-big;
+}
+#cat p::first-line {
+  color: purple;
+}
+#about {
+  color: $main-color;
+}
+#cat {
+  color: $dark-blue;
+}
+#hobbies {
+  color: rgb(72, 122, 231);
+}
+#gallery {
+  color: rgb(206, 85, 105);
+}
+#contacts {
+  color: $main-color;
+}
+#about:first-child {
+  color: darkgreen;
+} /*Найбільша специфічність:(1, 1, 0)*/
+#cat:nth-child(2) {
+  color: brown;
+} /*Найбільша специфічність:(1, 1, 0)*/
+#hobbies:nth-child(3) {
+  color: darksalmon;
+} /*Найбільша специфічність:(1, 1, 0)*/
+#gallery:nth-child(4) {
+  color: darkgoldenrod;
+} /*Найбільша специфічність:(1, 1, 0)*/
+#about h1::before {
+  content: '*';
+}
+#about h1::after {
+  content: '*';
+}
+#about p:last-child,
+#cat p:last-child {
+  margin-bottom: 0;
+}
+section li:not(:last-child) {
+  margin-bottom: 15px;
+}
+.sticky-wrapper {
+  height: 300px;
+  overflow-y: auto;
+}
+.sticky-wrapper h2 {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  margin: 0;
+  padding: 10px;
+}
+#gallery ul {
+  @extend %flex-center;
+  @extend %reset-list;
+  gap: 20px;
+}
+#gallery li {
+  flex-basis: 300px;
+  flex-grow: 0;
+}
+#hobbies ul {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  list-style: none;
+  padding: 10px;
+}
+#hobbies li {
+  padding: 6px 12px;
+  border-radius: $radius-l;
+  @include pill($block-bg);
+}

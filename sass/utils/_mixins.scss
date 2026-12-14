@@ -1,0 +1,15 @@
+@use "vars" as *;
+@mixin button-style($bg) {
+    background-color: $bg;
+    color: white;
+    border-radius: $radius-m;
+    transition: color 1500ms ease;
+}
+
+@mixin field-border($radius) {
+    border: 2px solid $dark-blue;
+    border-radius: $radius;
+}
+@mixin pill($bg) {
+    background-color: $bg;
+}

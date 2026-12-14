@@ -1,0 +1,20 @@
+@use "../utils/index." as *;
+
+button[type='submit'] {
+  background-color: green;
+  color: white;
+}
+button[type='reset'] {
+  background-color: red;
+  color: white;
+}
+button {
+  @include button-style(blue);
+  cursor: pointer;
+}
+button:hover {
+  color: darkgray;
+}
+button:focus {
+  outline: 1px solid black;
+}
