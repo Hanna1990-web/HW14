@@ -1,0 +1,24 @@
+@use '../utils/index' as *;
+
+#hobbies {
+  color: rgb(72, 122, 231);
+
+  &:nth-child(3) {
+    color: darksalmon;
+  }
+  ul {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    list-style: none;
+    padding: 10px;
+  }
+  li {
+    @include pill($block-bg, $radius-l, 6px 12px);
+
+    &::first-letter {
+      @extend %first-letter-big;
+    }
+  }
+}

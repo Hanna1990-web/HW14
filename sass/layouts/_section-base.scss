@@ -1,0 +1,28 @@
+@use '../utils/index' as *;
+
+section {
+  @extend %main-surface;
+  margin-bottom: 20px;
+  padding: 20px 0;
+
+  h2 {
+    color: $dark-blue;
+  }
+  li {
+    &:not(:last-child) {
+      margin-bottom: 15px;
+    }
+  }
+}
+.sticky-wrapper {
+  height: 300px;
+  overflow-y: auto;
+
+  h2 {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    margin: 0;
+    padding: 10px;
+  }
+}

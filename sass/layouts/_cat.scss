@@ -1,0 +1,19 @@
+@use '../utils/index' as *;
+
+#cat {
+  color: $dark-blue;
+  &:nth-child(2) {
+    color: brown;
+  }
+  p {
+    &::first-letter {
+      @extend %first-letter-big;
+    }
+    &::first-line {
+      color: purple;
+    }
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

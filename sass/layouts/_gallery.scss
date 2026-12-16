@@ -1,0 +1,18 @@
+@use '../utils/index' as *;
+
+#gallery {
+  color: rgb(206, 85, 105);
+
+  &:nth-child(4) {
+    color: darkgoldenrod;
+  }
+  ul {
+    @extend %flex-center;
+    @extend %reset-list;
+    gap: 20px;
+  }
+  li {
+    flex-basis: 300px;
+    flex-grow: 0;
+  }
+}

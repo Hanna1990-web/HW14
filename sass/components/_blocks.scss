@@ -1,4 +1,4 @@
-@use "../utils/index." as *;
+@use '../utils/index' as *;
 
 .block-1 {
   position: relative;
@@ -6,9 +6,7 @@
   max-width: 650px;
   min-height: 150px;
   margin: 0 auto 24px;
-  padding: 24px 24px 70px;
-  border-radius: $radius-l;
-  @include pill($block-bg);
+  @include pill($block-bg, $radius-l, 24px 24px 70px);
   text-align: center;
   font-size: 24px;
   display: flex;
@@ -20,9 +18,7 @@
   position: absolute;
   bottom: 16px;
   right: 16px;
-  padding: 8px 12px;
-  border-radius: $radius-s;
-  @include pill(lightpink);
+  @include pill(lightpink, $radius-s, 8px 12px);
   font-size: 14px;
 }
 @keyframes fadeIn {

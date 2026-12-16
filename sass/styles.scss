@@ -1,10 +1,15 @@
-@use "./layouts/base";
-@use "./layouts/header";
-@use "./layouts/footer";
-@use "./layouts/sections";
-@use "./layouts/tables";
+@use './layouts/base';
+@use './layouts/header';
+@use './layouts/footer';
+@use './layouts/section-base';
+@use './layouts/about';
+@use './layouts/cat';
+@use './layouts/hobbies';
+@use './layouts/gallery';
+@use './layouts/contacts';
+@use './layouts/tables';
 
-@use "./components/button";
-@use "./components/container";
-@use "./components/form";
-@use "./components/blocks";
+@use './components/button';
+@use './components/container';
+@use './components/form';
+@use './components/blocks';

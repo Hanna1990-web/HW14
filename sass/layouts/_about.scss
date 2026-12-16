@@ -1,0 +1,23 @@
+@use '../utils/index' as *;
+
+#about {
+  color: $main-color;
+
+  &:first-child {
+    color: darkgreen;
+  }
+  h1 {
+    &::before,
+    &::after {
+      content: ' * ';
+    }
+  }
+  p {
+    &::first-letter {
+      @extend %first-letter-big;
+    }
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

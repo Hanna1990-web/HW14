@@ -1,12 +1,13 @@
-@use "vars" as *;
+@use 'vars' as *;
 
 %first-letter-big {
   font-size: 24px;
   font-weight: 700;
 }
 
-%main-border {
+%main-surface {
   border: 2px solid $main-color;
+  background-color: $main-background;
 }
 %flex-center {
   display: flex;
@@ -14,6 +15,6 @@
   flex-wrap: wrap;
 }
 %reset-list {
-    list-style: none;
-    padding: 0;
+  list-style: none;
+  padding: 0;
 }

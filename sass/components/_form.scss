@@ -1,6 +1,7 @@
-@use "../utils/index." as *;
+@use '../utils/index' as *;
 
-label {
+label,
+legend {
   color: $dark-blue;
   font-weight: 700;
 }
@@ -9,8 +10,4 @@ input {
 }
 textarea {
   @include field-border($radius-m);
-}
-legend {
-  color: $dark-blue;
-  font-weight: 700;
 }

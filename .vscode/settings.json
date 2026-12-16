@@ -6,6 +6,12 @@
       "extensionName": ".css",
       "savePath": "/css",
       "savePathReplacementPairs": null
+    },
+    {
+      "format": "compressed",
+      "extensionName": ".min.css",
+      "savePath": "/css",
+      "savePathReplacementPairs": null
     }
   ],
   "liveSassCompile.settings.generateMap": true

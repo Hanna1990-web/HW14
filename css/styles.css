@@ -1,11 +1,11 @@
-@charset "UTF-8";
-#about p::first-letter, #cat p::first-letter, #hobbies li::first-letter {
+#hobbies li::first-letter, #cat p::first-letter, #about p::first-letter {
   font-size: 24px;
   font-weight: 700;
 }
 
 section, footer, header {
   border: 2px solid blueviolet;
+  background-color: lavenderblush;
 }
 
 #gallery ul, .menu {
@@ -88,7 +88,6 @@ main {
 }
 
 header {
-  background-color: lavenderblush;
   color: blueviolet;
   padding: 30px 0;
   position: fixed;
@@ -104,118 +103,56 @@ header {
   font-size: 18px;
 }
 
-nav a:hover,
-nav a:focus {
+nav ul {
+  list-style-type: none;
+}
+nav a {
+  display: inline-block;
+  cursor: pointer;
+  transition: color 1500ms ease, transform 1500ms ease, background-color 3000ms ease;
+}
+nav a:hover, nav a:focus {
   color: purple;
   background-color: rgb(216, 157, 164);
   transform: scale(1.25);
-}
-
-nav ul {
-  list-style-type: none;
 }
 
 .menu {
   align-items: center;
   gap: 8px 16px;
 }
-
 .menu li {
   display: inline;
 }
-
 .menu a {
   padding: 20px 30px;
 }
 
-nav a {
-  display: inline-block;
-  cursor: pointer;
-  transition: color 1500ms ease, transform 1500ms ease, background-color 3000ms ease;
-}
-
 footer {
-  background-color: lavenderblush;
   color: blueviolet;
   padding: 30px 0;
 }
-
-footer address a {
-  display: inline-block;
-  transition: color 1500ms ease;
-}
-
-footer address a:hover,
-footer address a:focus {
-  color: purple;
-}
-
 footer address {
   display: flex;
   justify-content: space-evenly;
   flex-wrap: wrap;
   gap: 12px;
 }
-
-section {
-  background-color: lavenderblush;
-  margin-bottom: 20px;
-  padding: 20px 0;
+footer address a {
+  display: inline-block;
+  transition: color 1500ms ease;
 }
-
-section h2 {
-  color: darkblue;
-}
-
-#cat p::first-line {
+footer address a:hover, footer address a:focus {
   color: purple;
 }
 
-#about {
-  color: blueviolet;
+section {
+  margin-bottom: 20px;
+  padding: 20px 0;
 }
-
-#cat {
+section h2 {
   color: darkblue;
 }
-
-#hobbies {
-  color: rgb(72, 122, 231);
-}
-
-#gallery {
-  color: rgb(206, 85, 105);
-}
-
-#contacts {
-  color: blueviolet;
-}
-
-#about:first-child {
-  color: darkgreen;
-} /*Найбільша специфічність:(1, 1, 0)*/
-#cat:nth-child(2) {
-  color: brown;
-} /*Найбільша специфічність:(1, 1, 0)*/
-#hobbies:nth-child(3) {
-  color: darksalmon;
-} /*Найбільша специфічність:(1, 1, 0)*/
-#gallery:nth-child(4) {
-  color: darkgoldenrod;
-} /*Найбільша специфічність:(1, 1, 0)*/
-#about h1::before {
-  content: "*";
-}
-
-#about h1::after {
-  content: "*";
-}
-
-#about p:last-child,
-#cat p:last-child {
-  margin-bottom: 0;
-}
-
 section li:not(:last-child) {
   margin-bottom: 15px;
 }
@@ -224,7 +161,6 @@ section li:not(:last-child) {
   height: 300px;
   overflow-y: auto;
 }
-
 .sticky-wrapper h2 {
   position: sticky;
   top: 0;
@@ -233,15 +169,38 @@ section li:not(:last-child) {
   padding: 10px;
 }
 
-#gallery ul {
-  gap: 20px;
+#about {
+  color: blueviolet;
+}
+#about:first-child {
+  color: darkgreen;
+}
+#about h1::before, #about h1::after {
+  content: " * ";
+}
+#about p:last-child {
+  margin-bottom: 0;
 }
 
-#gallery li {
-  flex-basis: 300px;
-  flex-grow: 0;
+#cat {
+  color: darkblue;
+}
+#cat:nth-child(2) {
+  color: brown;
+}
+#cat p::first-line {
+  color: purple;
+}
+#cat p:last-child {
+  margin-bottom: 0;
 }
 
+#hobbies {
+  color: rgb(72, 122, 231);
+}
+#hobbies:nth-child(3) {
+  color: darksalmon;
+}
 #hobbies ul {
   display: flex;
   align-items: flex-start;
@@ -250,37 +209,41 @@ section li:not(:last-child) {
   list-style: none;
   padding: 10px;
 }
-
 #hobbies li {
-  padding: 6px 12px;
-  border-radius: 16px;
   background-color: thistle;
+  border-radius: 16px;
+  padding: 6px 12px;
+}
+#gallery {
+  color: rgb(206, 85, 105);
+}
+#gallery:nth-child(4) {
+  color: darkgoldenrod;
+}
+#gallery ul {
+  gap: 20px;
+}
+#gallery li {
+  flex-basis: 300px;
+  flex-grow: 0;
+}
+
+#contacts {
+  color: blueviolet;
 }
 
 .tables-page {
   background: white;
   color: black;
 }
-
 .tables-page table {
   border-collapse: collapse;
   margin-bottom: 25px;
 }
-
 .tables-page th,
 .tables-page td {
   border: 1px solid black;
   padding: 10px;
-}
-
-button[type=submit] {
-  background-color: green;
-  color: white;
-}
-
-button[type=reset] {
-  background-color: red;
-  color: white;
 }
 
 button {
@@ -290,11 +253,17 @@ button {
   transition: color 1500ms ease;
   cursor: pointer;
 }
-
+button[type=submit] {
+  background-color: green;
+  color: white;
+}
+button[type=reset] {
+  background-color: red;
+  color: white;
+}
 button:hover {
   color: darkgray;
 }
-
 button:focus {
   outline: 1px solid black;
 }
@@ -305,7 +274,8 @@ button:focus {
   padding: 0 20px;
 }
 
-label {
+label,
+legend {
   color: darkblue;
   font-weight: 700;
 }
@@ -320,20 +290,15 @@ textarea {
   border-radius: 10px;
 }
 
-legend {
-  color: darkblue;
-  font-weight: 700;
-}
-
 .block-1 {
   position: relative;
   width: 100%;
   max-width: 650px;
   min-height: 150px;
   margin: 0 auto 24px;
-  padding: 24px 24px 70px;
-  border-radius: 16px;
   background-color: thistle;
+  border-radius: 16px;
+  padding: 24px 24px 70px;
   text-align: center;
   font-size: 24px;
   display: flex;
@@ -346,9 +311,9 @@ legend {
   position: absolute;
   bottom: 16px;
   right: 16px;
-  padding: 8px 12px;
-  border-radius: 8px;
   background-color: lightpink;
+  border-radius: 8px;
+  padding: 8px 12px;
   font-size: 14px;
 }
 
